@@ -6,6 +6,7 @@ import { StoreProvider } from './context/StoreContext';
 import './index.css';
 import './components/bits/bits.css';
 import './styles/pages.css';
+import './styles/brands.css';
 import './styles/shop.css';
 import './styles/detail.css';
 

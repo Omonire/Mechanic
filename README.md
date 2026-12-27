@@ -28,6 +28,18 @@ npm run preview   # serve the production build on port 3005
 
 React 18, TypeScript, Vite, React Router, Framer Motion, lucide-react.
 
-## Note
+## Structure
 
-This is a demo. Checkout takes no payment and delivery tracking is simulated in the browser.
+```
+src/
+  components/
+    bits/        React Bits style animated components
+    Navbar.tsx
+    Footer.tsx
+    Icon.tsx
+  context/StoreContext.tsx   cart, bookings and orders (localStorage)
+  data/          services and parts catalog
+  pages/         one file per route
+  lib/storage.ts ids, money and date helpers
+  styles/        pages.css, brands.css, shop.css, detail.css
+```
