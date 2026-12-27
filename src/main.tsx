@@ -9,6 +9,7 @@ import './styles/pages.css';
 import './styles/brands.css';
 import './styles/shop.css';
 import './styles/detail.css';
+import './styles/refinement.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
