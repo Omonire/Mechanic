@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, ArrowUpRight, Check, Clock3, Plus, ShieldCheck, Star, Wrench, Gauge, Truck, MapPin, Activity, Zap, Settings2 } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check, Clock3, Plus, ShieldCheck, Star, Gauge, Truck, MapPin, Activity, Settings2 } from 'lucide-react';
 import { services } from '../data/services';
 import { parts } from '../data/parts';
 import { money } from '../lib/storage';
